@@ -1,0 +1,36 @@
+[
+    {
+        "id":1,
+        "img":"../slideer/img-hero2.jpg"
+        
+
+    },{
+        "id":2,
+        "img":"../slideer/img2.jpg"
+    },
+    {
+        "id":3,
+        "img":"../slideer/img4.jpg"
+    },
+    {
+        "id":1,
+        "img":"../slideer/img-hero2.jpg"
+        
+
+    },{
+        "id":2,
+        "img":"../slideer/img2.jpg"
+    },
+    {
+        "id":3,
+        "img":"../slideer/img4.jpg"
+    },
+    {
+        "id":2,
+        "img":"../slideer/img2.jpg"
+    },
+    {
+        "id":3,
+        "img":"../slideer/img4.jpg"
+    }
+]
