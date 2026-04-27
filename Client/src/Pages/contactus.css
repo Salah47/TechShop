@@ -1,0 +1,24 @@
+/*body{
+    background-color: #0c0c0c;
+    color: #ffff;
+    font-family: 'Times New Roman', Times, serif;
+}*/
+.contact_form .form_control{
+    padding: 1.375rem .75rem;
+    line-height: 1.5;
+    color: #ffff;
+    background-color: #0c0c0c;
+    border-radius: 0 1 important;
+    border: 1px solid #fff; 
+}
+.contact_form input.form_control{
+    margin-bottom: 2em;
+    height: calc(2.5em + .75rem + 2px);
+}
+.btn{
+    color: white;
+    border: 2px solid white;
+}
+.btn:hover{
+    color: white;
+}
